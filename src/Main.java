@@ -28,6 +28,9 @@ public class Main {
         AppointmentManager appointmentManager =
                 new AppointmentManager();
 
+        // Command Pattern: keeps a history of successful operations for Undo.
+        CommandInvoker commandInvoker = new CommandInvoker();
+
         AppointmentLogObserver logObserver =
                 new AppointmentLogObserver();
 
@@ -61,7 +64,8 @@ public class Main {
                             factories,
                             appointmentManager,
                             externalCalendar,
-                            legacyCalendar
+                            legacyCalendar,
+                            commandInvoker
                     );
                     break;
 
@@ -69,7 +73,8 @@ public class Main {
 
                     cancelAppointment(
                             input,
-                            appointmentManager
+                            appointmentManager,
+                            commandInvoker
                     );
                     break;
 
@@ -90,6 +95,13 @@ public class Main {
                     System.out.println(
                             "Thank you for using the system."
                     );
+                    break;
+
+                case 7:
+
+                    if (commandInvoker.undoLastCommand()) {
+                        System.out.println("Last action undone successfully.");
+                    }
                     break;
 
                 default:
@@ -127,6 +139,8 @@ public class Main {
         System.out.println("5. View Notification Logs");
 
         System.out.println("6. Exit");
+
+        System.out.println("7. Undo Last Action");
     }
 
     // Factory Method
@@ -165,7 +179,8 @@ public class Main {
             List<ConsultationFactory> factories,
             AppointmentManager manager,
             CalendarService externalCalendar,
-            CalendarService legacyCalendar) {
+            CalendarService legacyCalendar,
+            CommandInvoker commandInvoker) {
 
         if (factories.isEmpty()) {
 
@@ -237,24 +252,30 @@ public class Main {
             return;
         }
 
-        Appointment appointment =
-                manager.addAppointment(
-                        consultation.getType(),
-                        date,
-                        time,
-                        selectedCalendar
-                );
-
-        System.out.println(
-                "Appointment created. Reference ID: "
-                + appointment.getId()
+        AddAppointmentCommand command = new AddAppointmentCommand(
+                manager,
+                consultation.getType(),
+                date,
+                time,
+                selectedCalendar
         );
+
+        if (commandInvoker.executeCommand(command)) {
+            Appointment appointment = command.getCreatedAppointment();
+            System.out.println(
+                    "Appointment created. Reference ID: "
+                    + appointment.getId()
+            );
+        } else {
+            System.out.println("Could not create the appointment.");
+        }
     }
 
     // Cancel Appointment
     private static void cancelAppointment(
             Scanner input,
-            AppointmentManager manager) {
+            AppointmentManager manager,
+            CommandInvoker commandInvoker) {
 
         showAppointments(manager);
 
@@ -269,14 +290,12 @@ public class Main {
 
         int id = readInt(input);
 
-        if (manager.cancelAppointment(id)) {
+        CancelAppointmentCommand command =
+                new CancelAppointmentCommand(manager, id);
 
-            System.out.println(
-                    "Appointment cancelled."
-            );
-
+        if (commandInvoker.executeCommand(command)) {
+            System.out.println("Appointment cancelled.");
         } else {
-
             System.out.println(
                     "Appointment ID not found. "
                     + "No notification was sent."
