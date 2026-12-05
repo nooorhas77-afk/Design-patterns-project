@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36">
   <diagram name="Page-1" id="fzTDcNqmcS9tFtdjuBSG">
-    <mxGraphModel dx="3516" dy="1934" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="4681" background="#ffffff" math="0" shadow="0">
+    <mxGraphModel dx="2978" dy="6723" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="4681" background="#ffffff" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -534,6 +534,30 @@
           <mxGeometry relative="1" x="-0.016" y="-2" as="geometry">
             <mxPoint x="10" y="10" as="offset" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-97" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF00,#B5739D);fontSize=16;shadow=1;opacity=22;" value="" vertex="1">
+          <mxGeometry height="705.5" width="1533" x="1211" y="832" as="geometry" />
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-99" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#A9C4EB,#B5739D);fontSize=16;shadow=1;opacity=22;" value="" vertex="1">
+          <mxGeometry height="692" width="1272" x="85" as="geometry" />
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-100" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF00,#B5739D);fontSize=16;shadow=1;opacity=22;" value="" vertex="1">
+          <mxGeometry height="657" width="961" x="1495" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-101" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF00,#B5739D);fontSize=16;shadow=1;opacity=22;" value="" vertex="1">
+          <mxGeometry height="825" width="966" x="159" y="1123" as="geometry" />
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-103" parent="1" style="text;whiteSpace=wrap;html=1;opacity=26;fontColor=#CDA2BE;" value="&lt;span style=&quot;font-family: Helvetica; font-size: 23px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(27, 29, 30); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Factory Method Pattern&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="400.33" x="563.8299999999999" y="-37" as="geometry" />
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-104" parent="1" style="text;whiteSpace=wrap;html=1;opacity=26;fontColor=#CDA2BE;" value="&lt;span style=&quot;font-family: Helvetica; font-size: 23px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(27, 29, 30); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Adapter Pattern&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="400.33" x="1889" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-105" parent="1" style="text;whiteSpace=wrap;html=1;opacity=26;fontColor=#CDA2BE;" value="&lt;span style=&quot;font-family: Helvetica; font-size: 23px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(27, 29, 30); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Obsrver Pattern&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="400.33" x="1885" y="792" as="geometry" />
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-106" parent="1" style="text;whiteSpace=wrap;html=1;opacity=26;fontColor=#CDA2BE;" value="&lt;span style=&quot;font-family: Helvetica; font-size: 23px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(27, 29, 30); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Command Pattern&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="400.33" x="568" y="1083" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
