@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36">
   <diagram name="Page-1" id="fzTDcNqmcS9tFtdjuBSG">
-    <mxGraphModel dx="2888" dy="1604" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="4681" background="#ffffff" math="0" shadow="0">
+    <mxGraphModel dx="1553" dy="855" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="4681" background="#ffffff" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -299,12 +299,12 @@
         <mxCell id="j_B3YC5NkN7gf4-FHAMa-4" parent="j_B3YC5NkN7gf4-FHAMa-3" style="text;strokeColor=#56517e;fillColor=#d0cee2;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+update(action: String, appointment: Appointment):void&lt;/div&gt;" vertex="1">
           <mxGeometry height="62" width="327" y="32" as="geometry" />
         </mxCell>
-        <mxCell id="j_B3YC5NkN7gf4-FHAMa-5" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=31;fillColor=#76608a;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontColor=#ffffff;strokeColor=#432D57;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;ِAppointmentSubject&lt;/font&gt;&lt;/pre&gt;" vertex="1">
-          <mxGeometry height="114" width="355" x="1387" y="1028" as="geometry">
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-5" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=31;fillColor=#76608a;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontColor=#ffffff;strokeColor=#432D57;align=center;verticalAlign=middle;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;«interface»&lt;br&gt;AppointmentSubject&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="114" width="355" x="1387" y="1018" as="geometry">
             <mxRectangle height="78" width="178" x="334" y="380" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="j_B3YC5NkN7gf4-FHAMa-6" parent="j_B3YC5NkN7gf4-FHAMa-5" style="text;strokeColor=#56517e;fillColor=#d0cee2;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;font color=&quot;#000000&quot;&gt;&lt;div style=&quot;&quot;&gt;- observer: List&amp;lt;AppointmentObserver&amp;gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;+ attach(observer: AppointmentObserver):void&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;+ detach(&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;observer: AppointmentObserver):void&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;+notifyObsrver(action:String , appointment:Appointemnt) : void&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-6" parent="j_B3YC5NkN7gf4-FHAMa-5" style="text;strokeColor=#56517e;fillColor=#d0cee2;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;font color=&quot;#000000&quot;&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;+ attach(observer: AppointmentObserver):void&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;+ detach(&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;observer: AppointmentObserver):void&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;+notifyObsrver(action:String , appointment:Appointemnt) : void&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="83" width="355" y="31" as="geometry" />
         </mxCell>
         <mxCell id="j_B3YC5NkN7gf4-FHAMa-7" edge="1" parent="j_B3YC5NkN7gf4-FHAMa-5" source="j_B3YC5NkN7gf4-FHAMa-6" style="endArrow=none;html=1;rounded=0;exitX=-0.003;exitY=0.262;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.001;entryY=0.257;entryDx=0;entryDy=0;entryPerimeter=0;" target="j_B3YC5NkN7gf4-FHAMa-6" value="">
@@ -314,39 +314,41 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="j_B3YC5NkN7gf4-FHAMa-9" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=31;fillColor=#76608a;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontColor=#ffffff;strokeColor=#432D57;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;ِAppointmentManager&lt;/font&gt;&lt;/pre&gt;" vertex="1">
-          <mxGeometry height="114" width="355" x="1400" y="1278" as="geometry">
+          <mxGeometry height="202" width="528" x="1267" y="1275" as="geometry">
             <mxRectangle height="78" width="178" x="334" y="380" as="alternateBounds" />
           </mxGeometry>
-        </mxCell>
-        <mxCell id="j_B3YC5NkN7gf4-FHAMa-10" parent="j_B3YC5NkN7gf4-FHAMa-9" style="text;strokeColor=#56517e;fillColor=#d0cee2;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;font color=&quot;#000000&quot;&gt;&lt;div style=&quot;&quot;&gt;- appointment: List&amp;lt;Appointment&amp;gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; - subject : AppointmentSubject&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;+ addAppointment(appointment: Appointment):void&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;+ cancelAppointment(&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;id: int):void&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="83" width="355" y="31" as="geometry" />
         </mxCell>
         <mxCell id="j_B3YC5NkN7gf4-FHAMa-11" edge="1" parent="j_B3YC5NkN7gf4-FHAMa-9" style="endArrow=none;html=1;rounded=0;exitX=-0.003;exitY=0.262;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.001;entryY=0.257;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;innerLoopWaypoints=1;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
-              <mxPoint x="-0.7500000000000001" y="66" />
-              <mxPoint x="355.75" y="66" />
+              <mxPoint x="-0.7" y="82" />
+              <mxPoint x="355.7" y="82" />
             </Array>
             <mxPoint x="-0.7150000000000546" y="97.7460000000001" as="sourcePoint" />
             <mxPoint x="355.70500000000004" y="97.33100000000013" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-10" parent="j_B3YC5NkN7gf4-FHAMa-9" style="text;strokeColor=#56517e;fillColor=#d0cee2;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;font color=&quot;#000000&quot;&gt;&lt;div style=&quot;&quot;&gt;- appointments: List&amp;lt;Appointment&amp;gt;&amp;nbsp; &amp;nbsp;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;&amp;nbsp;- observers: List&amp;lt;AppointmentObserver&amp;gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;-nextID : int&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;+ addAppointment(type:String,date:String,time:String, calendarService:CalendarService):Appointment&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;+ cancelAppointment(appointmentI&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;d): boolean&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;+attach(observer) : void&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;+detach(observer) : void&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;+notifiyObservers(action:String , appointment:Appointment) : void&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;+getAppointments() : List&amp;lt;Appointment&amp;gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="171" width="528" y="31" as="geometry" />
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-59" edge="1" parent="j_B3YC5NkN7gf4-FHAMa-9" source="j_B3YC5NkN7gf4-FHAMa-10" style="endArrow=none;html=1;rounded=0;exitX=0.01;exitY=0.329;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.002;entryY=0.337;entryDx=0;entryDy=0;entryPerimeter=0;" target="j_B3YC5NkN7gf4-FHAMa-10" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="182" y="72" as="sourcePoint" />
+            <mxPoint x="424" y="75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="j_B3YC5NkN7gf4-FHAMa-15" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;fillColor=#76608a;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontColor=#ffffff;strokeColor=#432D57;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;ِAppointment&lt;/font&gt;&lt;/pre&gt;" vertex="1">
-          <mxGeometry height="137" width="355" x="1892" y="1255" as="geometry">
+          <mxGeometry height="239" width="245" x="1905" y="1244" as="geometry">
             <mxRectangle height="78" width="178" x="334" y="380" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="j_B3YC5NkN7gf4-FHAMa-16" parent="j_B3YC5NkN7gf4-FHAMa-15" style="text;strokeColor=#56517e;fillColor=#d0cee2;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;font color=&quot;#000000&quot;&gt;&lt;div style=&quot;&quot;&gt;- id : int&lt;/div&gt;&lt;div style=&quot;&quot;&gt;- type : String&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;- date : String&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; - time : String&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; + getDetails() : String&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="107" width="355" y="30" as="geometry" />
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-16" parent="j_B3YC5NkN7gf4-FHAMa-15" style="text;strokeColor=#56517e;fillColor=#d0cee2;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;font color=&quot;#000000&quot;&gt;&lt;div style=&quot;&quot;&gt;- id : int&lt;/div&gt;&lt;div style=&quot;&quot;&gt;- consultationType : String&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;- date : String&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; - time : String&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;-&amp;nbsp; &amp;nbsp;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;calendarService&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;:CalendarService&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent; white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent; white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent; white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent; white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent; white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent; white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent; white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent; white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent; white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;&amp;nbsp; &amp;nbsp;+ getd () : int&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;+getConsultationType() : String&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;+getDate() : String&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;+getTime : String&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;+getCalendarService() :&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;CalendarService&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;+toString : String&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="209" width="245" y="30" as="geometry" />
         </mxCell>
-        <mxCell id="j_B3YC5NkN7gf4-FHAMa-17" edge="1" parent="j_B3YC5NkN7gf4-FHAMa-15" source="j_B3YC5NkN7gf4-FHAMa-16" style="endArrow=none;html=1;rounded=0;exitX=-0.003;exitY=0.262;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.001;entryY=0.257;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;innerLoopWaypoints=1;" target="j_B3YC5NkN7gf4-FHAMa-16" value="">
-          <mxGeometry height="50" relative="1" width="50" x="0.1291" as="geometry">
-            <Array as="points">
-              <mxPoint x="-1.1" y="96.5" />
-              <mxPoint x="355.4" y="96.5" />
-            </Array>
-            <mxPoint x="196" y="8" as="sourcePoint" />
-            <mxPoint x="246" y="-42" as="targetPoint" />
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-54" edge="1" parent="j_B3YC5NkN7gf4-FHAMa-15" source="j_B3YC5NkN7gf4-FHAMa-16" style="endArrow=none;html=1;rounded=0;exitX=0.014;exitY=0.414;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="j_B3YC5NkN7gf4-FHAMa-15" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="91" y="117" as="sourcePoint" />
+            <mxPoint x="447" y="116" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="j_B3YC5NkN7gf4-FHAMa-18" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=31;fillColor=#76608a;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontColor=#ffffff;strokeColor=#432D57;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;ِAppointmentLogObserver&lt;/font&gt;&lt;/pre&gt;" vertex="1">
@@ -354,7 +356,7 @@
             <mxRectangle height="78" width="178" x="334" y="380" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="j_B3YC5NkN7gf4-FHAMa-19" parent="j_B3YC5NkN7gf4-FHAMa-18" style="text;strokeColor=#56517e;fillColor=#d0cee2;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;font color=&quot;#000000&quot;&gt;&lt;div style=&quot;&quot;&gt;iImplements AppointmentObserver&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;+ update(action:String ,&amp;nbsp; appointment : Appointment):void&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-19" parent="j_B3YC5NkN7gf4-FHAMa-18" style="text;strokeColor=#56517e;fillColor=#d0cee2;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;font color=&quot;#000000&quot;&gt;&lt;div style=&quot;&quot;&gt;-logs : List &amp;lt;String&amp;gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;+ update(action:String ,&amp;nbsp; appointment : Appointment):void&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;+getLogs() : List &amp;lt;String&amp;gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="83" width="355" y="31" as="geometry" />
         </mxCell>
         <mxCell id="j_B3YC5NkN7gf4-FHAMa-20" edge="1" parent="j_B3YC5NkN7gf4-FHAMa-18" source="j_B3YC5NkN7gf4-FHAMa-19" style="endArrow=none;html=1;rounded=0;exitX=-0.003;exitY=0.262;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.001;entryY=0.257;entryDx=0;entryDy=0;entryPerimeter=0;" target="j_B3YC5NkN7gf4-FHAMa-19" value="">
@@ -369,22 +371,75 @@
             <mxPoint x="2030.51" y="965.65" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="j_B3YC5NkN7gf4-FHAMa-31" edge="1" parent="1" source="j_B3YC5NkN7gf4-FHAMa-5" style="endArrow=open;startArrow=none;endFill=0;startFill=0;endSize=8;html=1;verticalAlign=bottom;labelBackgroundColor=none;strokeWidth=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=#ffffff;fontStyle=0;horizontal=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="j_B3YC5NkN7gf4-FHAMa-3" value="">
-          <mxGeometry relative="1" width="160" as="geometry">
-            <mxPoint x="1813" y="1132" as="sourcePoint" />
-            <mxPoint x="1973" y="1132" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="j_B3YC5NkN7gf4-FHAMa-32" edge="1" parent="1" source="j_B3YC5NkN7gf4-FHAMa-9" style="endArrow=open;startArrow=none;endFill=0;startFill=0;endSize=8;html=1;verticalAlign=bottom;labelBackgroundColor=none;strokeWidth=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=#ffffff;fontStyle=0;horizontal=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
-          <mxGeometry relative="1" width="160" as="geometry">
-            <mxPoint x="1558" y="1239" as="sourcePoint" />
-            <mxPoint x="1577.5" y="1144.57" as="targetPoint" />
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-43" connectable="0" parent="j_B3YC5NkN7gf4-FHAMa-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;fontColor=#ffffff;fontStyle=0;labelBackgroundColor=none;" value="Text" vertex="1">
+          <mxGeometry relative="1" x="0.1263" y="-2" as="geometry">
+            <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="j_B3YC5NkN7gf4-FHAMa-36" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=none;endFill=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="j_B3YC5NkN7gf4-FHAMa-9">
-          <mxGeometry relative="1" x="-0.2423" as="geometry">
-            <mxPoint x="1893" y="1335" as="sourcePoint" />
+          <mxGeometry relative="1" x="0.052" as="geometry">
+            <Array as="points">
+              <mxPoint x="1902.8" y="1379" />
+            </Array>
+            <mxPoint x="1902.77" y="1381.59" as="sourcePoint" />
             <mxPoint x="1809" y="1318" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-38" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=31;fillColor=#76608a;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontColor=#ffffff;strokeColor=#432D57;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;UserNotificationObserver&lt;/font&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="114" width="355" x="2377" y="1018" as="geometry">
+            <mxRectangle height="78" width="178" x="334" y="380" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-39" parent="j_B3YC5NkN7gf4-FHAMa-38" style="text;strokeColor=#56517e;fillColor=#d0cee2;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;font color=&quot;#000000&quot;&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;+ update(action:String ,&amp;nbsp; appointment : Appointment):void&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="83" width="355" y="31" as="geometry" />
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-40" edge="1" parent="j_B3YC5NkN7gf4-FHAMa-38" source="j_B3YC5NkN7gf4-FHAMa-39" style="endArrow=none;html=1;rounded=0;exitX=-0.003;exitY=0.262;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.001;entryY=0.257;entryDx=0;entryDy=0;entryPerimeter=0;" target="j_B3YC5NkN7gf4-FHAMa-39" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="196" y="8" as="sourcePoint" />
+            <mxPoint x="246" y="-42" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-44" edge="1" parent="1" source="j_B3YC5NkN7gf4-FHAMa-39" style="endArrow=block;startArrow=none;endFill=0;startFill=0;endSize=8;html=1;verticalAlign=bottom;dashed=1;labelBackgroundColor=none;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=#ffffff;fontStyle=0;horizontal=1;exitX=-0.003;exitY=0.272;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="j_B3YC5NkN7gf4-FHAMa-3" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="2298" y="1122" as="sourcePoint" />
+            <mxPoint x="2225.09" y="1071" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-45" connectable="0" parent="j_B3YC5NkN7gf4-FHAMa-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;fontColor=#ffffff;fontStyle=0;labelBackgroundColor=none;" value="Text" vertex="1">
+          <mxGeometry relative="1" x="-0.4166" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-47" edge="1" parent="1" style="endArrow=block;startArrow=none;endFill=0;startFill=0;endSize=8;html=1;verticalAlign=bottom;dashed=1;labelBackgroundColor=none;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=#ffffff;fontStyle=0;horizontal=1;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="1574" y="1271.48" as="sourcePoint" />
+            <mxPoint x="1574" y="1136.71" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-48" connectable="0" parent="j_B3YC5NkN7gf4-FHAMa-47" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;fontColor=#ffffff;fontStyle=0;labelBackgroundColor=none;" value="Text" vertex="1">
+          <mxGeometry relative="1" x="-0.0283" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-62" edge="1" parent="1" source="j_B3YC5NkN7gf4-FHAMa-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=none;endFill=0;entryX=1;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=1;exitDx=0;exitDy=0;" target="j_B3YC5NkN7gf4-FHAMa-9">
+          <mxGeometry relative="1" x="-0.2936" as="geometry">
+            <Array as="points">
+              <mxPoint x="1866" y="1103.7" />
+              <mxPoint x="1795" y="1103.7" />
+            </Array>
+            <mxPoint x="1898.77" y="1174.59" as="sourcePoint" />
+            <mxPoint x="1791" y="1169" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-63" edge="1" parent="1" source="j_B3YC5NkN7gf4-FHAMa-5" style="endArrow=block;startArrow=none;endFill=0;startFill=0;endSize=8;html=1;verticalAlign=bottom;dashed=1;labelBackgroundColor=none;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=#ffffff;fontStyle=0;horizontal=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" target="j_B3YC5NkN7gf4-FHAMa-4" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="1781" y="1095.77" as="sourcePoint" />
+            <mxPoint x="1781" y="961" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j_B3YC5NkN7gf4-FHAMa-64" connectable="0" parent="j_B3YC5NkN7gf4-FHAMa-63" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;fontColor=#ffffff;fontStyle=0;labelBackgroundColor=none;" value="Text" vertex="1">
+          <mxGeometry relative="1" x="-0.0283" y="-2" as="geometry">
+            <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
       </root>
