@@ -89,6 +89,35 @@ public class AppointmentManager implements AppointmentSubject {
         return false;
     }
 
+
+    // Find an appointment by its reference ID.
+    public Appointment getAppointmentById(int appointmentId) {
+        for (Appointment appointment : appointments) {
+            if (appointment.getId() == appointmentId) {
+                return appointment;
+            }
+        }
+        return null;
+    }
+
+    // Restore the original appointment during an Undo operation.
+    // The same Appointment object and ID are preserved.
+    public boolean restoreAppointment(Appointment appointment) {
+        if (appointment == null || getAppointmentById(appointment.getId()) != null) {
+            return false;
+        }
+
+        appointment.getCalendarService().addAppointment(
+                appointment.getConsultationType(),
+                appointment.getDate(),
+                appointment.getTime()
+        );
+
+        appointments.add(appointment);
+        notifyObservers("RESTORED", appointment);
+        return true;
+    }
+
     public List<Appointment> getAppointments() {
 
         return Collections.unmodifiableList(appointments);
